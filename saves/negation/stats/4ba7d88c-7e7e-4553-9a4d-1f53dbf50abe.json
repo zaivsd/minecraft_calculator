@@ -1,0 +1,30 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:grass_block": 144,
+      "minecraft:light_gray_concrete": 35,
+      "minecraft:repeater": 42,
+      "minecraft:redstone_block": 77,
+      "minecraft:white_concrete": 12,
+      "minecraft:redstone": 155
+    },
+    "minecraft:picked_up": {
+      "minecraft:redstone": 84,
+      "minecraft:repeater": 6
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 27535,
+      "minecraft:time_since_rest": 66912,
+      "minecraft:walk_one_cm": 21931,
+      "minecraft:total_world_time": 83683,
+      "minecraft:leave_game": 2,
+      "minecraft:fly_one_cm": 2484017,
+      "minecraft:crouch_one_cm": 13,
+      "minecraft:sneak_time": 9863,
+      "minecraft:play_time": 66912,
+      "minecraft:jump": 125,
+      "minecraft:time_since_death": 66912
+    }
+  },
+  "DataVersion": 4671
+}
