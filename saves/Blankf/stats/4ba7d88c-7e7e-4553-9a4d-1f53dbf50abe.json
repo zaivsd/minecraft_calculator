@@ -1,29 +1,29 @@
 {
   "stats": {
+    "minecraft:picked_up": {
+      "minecraft:redstone": 174
+    },
     "minecraft:custom": {
-      "minecraft:sprint_one_cm": 41964,
-      "minecraft:time_since_rest": 131865,
-      "minecraft:walk_one_cm": 48444,
-      "minecraft:total_world_time": 257023,
-      "minecraft:leave_game": 5,
-      "minecraft:fly_one_cm": 3053745,
-      "minecraft:crouch_one_cm": 1057,
-      "minecraft:sneak_time": 16288,
-      "minecraft:play_time": 131865,
-      "minecraft:jump": 401,
-      "minecraft:time_since_death": 131865
+      "minecraft:sprint_one_cm": 54344,
+      "minecraft:time_since_rest": 188934,
+      "minecraft:walk_one_cm": 64285,
+      "minecraft:total_world_time": 341343,
+      "minecraft:leave_game": 6,
+      "minecraft:fly_one_cm": 4443012,
+      "minecraft:crouch_one_cm": 1311,
+      "minecraft:sneak_time": 22406,
+      "minecraft:play_time": 188934,
+      "minecraft:jump": 484,
+      "minecraft:time_since_death": 188934
     },
     "minecraft:used": {
       "minecraft:grass_block": 88,
-      "minecraft:light_gray_concrete": 643,
-      "minecraft:repeater": 18,
-      "minecraft:redstone_block": 52,
+      "minecraft:light_gray_concrete": 684,
+      "minecraft:repeater": 38,
+      "minecraft:redstone_block": 120,
       "minecraft:white_concrete": 10,
-      "minecraft:observer": 12,
-      "minecraft:redstone": 931
-    },
-    "minecraft:picked_up": {
-      "minecraft:redstone": 173
+      "minecraft:observer": 19,
+      "minecraft:redstone": 1040
     }
   },
   "DataVersion": 4671
