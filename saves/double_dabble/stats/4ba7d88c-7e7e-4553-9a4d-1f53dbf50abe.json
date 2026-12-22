@@ -1,27 +1,33 @@
 {
   "stats": {
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 92701,
+      "minecraft:time_since_rest": 292203,
+      "minecraft:walk_one_cm": 112452,
+      "minecraft:total_world_time": 520561,
+      "minecraft:leave_game": 12,
+      "minecraft:fly_one_cm": 16029107,
+      "minecraft:crouch_one_cm": 6963,
+      "minecraft:sneak_time": 29883,
+      "minecraft:play_time": 292203,
+      "minecraft:jump": 608,
+      "minecraft:time_since_death": 292203
+    },
     "minecraft:used": {
-      "minecraft:grass_block": 28,
-      "minecraft:light_gray_concrete": 17,
-      "minecraft:lime_concrete": 67,
-      "minecraft:redstone": 604
+      "minecraft:grass_block": 33,
+      "minecraft:sticky_piston": 1,
+      "minecraft:light_gray_concrete": 45,
+      "minecraft:repeater": 110,
+      "minecraft:redstone_block": 141,
+      "minecraft:oak_sign": 2,
+      "minecraft:lime_concrete": 96,
+      "minecraft:redstone": 619,
+      "minecraft:dirt": 1,
+      "minecraft:white_wool": 4
     },
     "minecraft:picked_up": {
       "minecraft:redstone": 12,
       "minecraft:repeater": 2
-    },
-    "minecraft:custom": {
-      "minecraft:sprint_one_cm": 34543,
-      "minecraft:time_since_rest": 86616,
-      "minecraft:walk_one_cm": 38591,
-      "minecraft:total_world_time": 101420,
-      "minecraft:leave_game": 2,
-      "minecraft:fly_one_cm": 3138472,
-      "minecraft:crouch_one_cm": 43,
-      "minecraft:sneak_time": 11901,
-      "minecraft:play_time": 86616,
-      "minecraft:jump": 186,
-      "minecraft:time_since_death": 86616
     }
   },
   "DataVersion": 4671
